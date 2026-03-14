@@ -116,7 +116,7 @@ uv sync          # uv auto-fetches 3.13 if not installed, recreates .venv
 Clone and run in under 30 seconds:
 
 ```bash
-git clone https://github.com/you/weather-fetch
+git clone https://github.com/lkannan/weather-fetch
 cd weather-fetch
 
 uv sync                        # installs exact deps from uv.lock
